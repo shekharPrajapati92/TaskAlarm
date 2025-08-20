@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "AlarmApp"
+rootProject.name = "Alarmop"
 include(":app")

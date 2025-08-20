@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "com.alarmapp"
+    namespace = "app.alarmop.com"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "com.alarmapp"
+        applicationId = "app.alarmop.com"
         minSdk = 24
         targetSdk = 34
         versionCode = 1
